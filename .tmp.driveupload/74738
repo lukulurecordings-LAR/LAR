@@ -1,0 +1,18 @@
+# pack-refs with: peeled fully-peeled sorted 
+4fb05a8ff46ba5477ed6a70cafaab75de844acb7 refs/gitmsg/social/config
+cfb829ec42d15e9f97a652b144591a1f838ad9cb refs/heads/Expand
+3f3c2aa349eff9f60b4acd22030cb9c040896bf9 refs/heads/agents/compatible-tapir
+1c534f5875658164b77a07b4ba449d0ff1656535 refs/heads/fix/application-quality-security
+0a55122a7abe9b82c5c023b7593647e1103d7cc6 refs/heads/fix/magic-patterns-design-system
+2f1827c1e76698f26824b1e25e804f9d9e5ab5a9 refs/heads/main
+6e9e92d0270e66f654ff2644972fc594b9742ae4 refs/remotes/origin/DjNastor-patch-1
+cfb829ec42d15e9f97a652b144591a1f838ad9cb refs/remotes/origin/Expand
+16836a9d07c1299f900afb54bd95e4aa58ee8820 refs/remotes/origin/academy-student-hub-20261107
+3f3c2aa349eff9f60b4acd22030cb9c040896bf9 refs/remotes/origin/agents/compatible-tapir
+1c534f5875658164b77a07b4ba449d0ff1656535 refs/remotes/origin/fix/application-quality-security
+0a55122a7abe9b82c5c023b7593647e1103d7cc6 refs/remotes/origin/fix/magic-patterns-design-system
+689027b4e29c1495fb7e8792dec5265e873922d6 refs/remotes/origin/improve-academy-enrolment-ui
+a6b6fcad111b2aaafc1bec55684583c1bcc33c3c refs/remotes/origin/improve/simpler-enquiry-form
+53213120cac2dc25ed0cd7cc3b1ce35cb4483bee refs/remotes/origin/improve/update-all-ux
+724a515a4089547035b6c9bc3005c09fa2d16b4b refs/remotes/origin/main
+f3af5b40e882611e2802aabc2d3b3f1048487e50 refs/stash

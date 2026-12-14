@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { label: 'Services', to: '/#services', section: 'services' },
   { label: 'Label News', to: '/news', section: 'news' },
   { label: 'Enquire', to: '/enquire', section: 'enquire' },
-  { label: 'Student Login', to: '/student/login', section: 'student', icon: LogInIcon },
+  { label: 'Student portal', to: '/student/login', section: 'student', icon: LogInIcon },
 ];
 
 const OBSERVED_SECTIONS: Record<string, string> = {
@@ -170,7 +170,7 @@ export function Navbar() {
               );
             })}
             <Link className="button button-primary" to="/enquire">
-              Start an enquiry
+              Join the academy
             </Link>
           </motion.div>
         )}

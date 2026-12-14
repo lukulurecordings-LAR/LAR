@@ -1408,3 +1408,21 @@ body { overflow-x: clip; }
     border-left: 0;
   }
 }
+
+
+/* --- Lukulu Academy design refinement --- */
+:root { --orange-bright: #ff8b61; --gold-bright: #ffd166; --glow-orange: rgba(240, 122, 79, 0.2); --glow-gold: rgba(243, 180, 63, 0.14); }
+body { background: radial-gradient(circle at 82% 8%, var(--glow-orange), transparent 26rem), radial-gradient(circle at 8% 62%, var(--glow-gold), transparent 22rem), var(--bg); }
+.hero { isolation: isolate; }
+.hero-copy { max-width: 47rem; }
+.hero h1 { max-width: 9ch; text-wrap: balance; }
+.hero-title-accent { background: linear-gradient(110deg, var(--orange-bright), var(--gold-bright)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-console { border-color: rgba(243, 180, 63, 0.38); box-shadow: 1.25rem 1.25rem rgba(240, 122, 79, 0.08), 0 0 3rem rgba(240, 122, 79, 0.08); transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease; }
+.hero-console:hover { border-color: var(--orange); box-shadow: 1rem 1rem rgba(240, 122, 79, 0.1), 0 0 4rem rgba(240, 122, 79, 0.12); transform: translateY(-4px); }
+.hero-actions .button-primary { box-shadow: 0 0 0 0 var(--glow-orange); }
+.hero-actions .button-primary:hover { box-shadow: 0 0 0 0.35rem var(--glow-orange); }
+.ecosystem-list li { transition: background 180ms ease, padding-left 180ms ease; }
+.ecosystem-list li:hover { background: rgba(240, 122, 79, 0.045); padding-left: 0.75rem; }
+.ecosystem-list li:hover svg { color: var(--gold); }
+@media (max-width: 760px) { .hero { min-height: auto; padding-top: calc(var(--nav-height) + 3.5rem); } .hero-grid, .ecosystem-layout, .licence-console { grid-template-columns: 1fr; } .hero h1 { font-size: clamp(3.25rem, 16vw, 5.8rem); } .hero-console { margin-top: 1rem; } .hero-actions { align-items: stretch; flex-direction: column; } .hero-actions .button { width: 100%; } .ecosystem-list li { grid-template-columns: 2rem 2.2rem 1fr; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }
